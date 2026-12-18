@@ -18,10 +18,6 @@ Docente: Gustavo Fernández
 
 20 de diciembre de 2026
 
-**Nota del autor**
-
-Guía de Prácticas \#01, componente de aplicación y experimentación, entrega 01 (secciones 1, 2 y 3). Caso real anonimizado: se omiten el nombre de la institución, sus enlaces y los nombres de sus sistemas, y las cifras públicas se redondean. Toda la configuración interna (red, servidores, controles y vulnerabilidades) es un modelo generado con fines académicos: no describe la infraestructura real de la institución ni afirma que tenga esas debilidades. No se realizaron escaneos, pruebas ni accesos a sus sistemas, y no se usaron datos personales.
-
 # Introducción
 
 La información se ha convertido en uno de los activos más valiosos de cualquier organización, y protegerla exige algo más que instalar un antivirus. La seguridad informática busca preservar la confidencialidad, la integridad y la disponibilidad de los datos y de los sistemas que los procesan. A esos pilares se suman la autenticación, la autorización, la trazabilidad y la continuidad del servicio, tanto en el plano físico como en el lógico (Giménez Albacete, 2023). Para hacerlo de forma ordenada, las organizaciones se apoyan en marcos reconocidos. La norma ISO/IEC 27001:2022 define los requisitos de un sistema de gestión de seguridad de la información (SGSI) basado en la valoración y el tratamiento de riesgos (International Organization for Standardization \[ISO\] & International Electrotechnical Commission \[IEC\], 2022a). Por su parte, ISO/IEC 27002:2022 reúne 93 controles agrupados en cuatro temas: organizacionales, de personas, físicos y tecnológicos (Borghello, 2022; ISO & IEC, 2022b).
