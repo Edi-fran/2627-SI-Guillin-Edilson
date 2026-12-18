@@ -65,7 +65,7 @@ Metodología incremental: [entregas/README.md](entregas/README.md).
     │   ├── documento/      # INFORME_AVANCE_01_UEA.pdf · .md · .docx
     │   ├── presentacion/   # DIAPOSITIVAS_AVANCE_01.pdf · .md · .pptx
     │   ├── guion-video/    # GUION_EXPOSICION_AVANCE_01.md
-    │   └── evidencias/     # 01 a 05 .md, diagrama .drawio/.png/.svg, mapa de calor, .xlsx
+    │   └── evidencias/     # 01 a 05 .md, diagrama .drawio.png/.png/.svg, mapa de calor, .xlsx
     ├── entrega-02-seguridad-web/
     ├── entrega-03-seguridad-bases-datos/
     └── entrega-04-redes-y-propuesta-final/

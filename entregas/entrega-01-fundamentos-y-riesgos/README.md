@@ -29,7 +29,7 @@
 | 🎬 `guion-video/` | [`GUION_EXPOSICION_AVANCE_01.md`](./guion-video/GUION_EXPOSICION_AVANCE_01.md) | Guion cronometrado lámina por lámina (≈ 6 min 15 s). |
 | 🔎 `evidencias/` | [`01_fuentes_primarias_web_y_rendicion_cuentas_dic2026.md`](./evidencias/01_fuentes_primarias_web_y_rendicion_cuentas_dic2026.md) | Levantamiento pasivo de fuentes públicas 🟢 y contexto (1.1, 1.2). |
 | 🗂️ `evidencias/` | [`02_inventario_y_clasificacion_activos_cid.md`](./evidencias/02_inventario_y_clasificacion_activos_cid.md) | **18 activos** clasificados por Confidencialidad, Integridad y Disponibilidad. |
-| 🗺️ `evidencias/` | [`03_diagrama_general_entorno_inicial.md`](./evidencias/03_diagrama_general_entorno_inicial.md) · [`.drawio`](./evidencias/diagrama_entorno_inicial_ies.drawio) · [`.png`](./evidencias/diagrama_entorno_inicial_ies.png) · [`.svg`](./evidencias/diagrama_entorno_inicial_ies.svg) | Diagrama inicial (Mermaid, imagen y Draw.io editable) con leyenda de procedencia. |
+| 🗺️ `evidencias/` | [`03_diagrama_general_entorno_inicial.md`](./evidencias/03_diagrama_general_entorno_inicial.md) · [`.drawio.png`](./evidencias/diagrama_entorno_inicial_ies.drawio.png) · [`.png`](./evidencias/diagrama_entorno_inicial_ies.png) · [`.svg`](./evidencias/diagrama_entorno_inicial_ies.svg) | Diagrama inicial (Mermaid, imagen y Draw.io editable) con leyenda de procedencia. |
 | 🛡️ `evidencias/` | [`04_tablas_controles_y_matriz_riesgos.md`](./evidencias/04_tablas_controles_y_matriz_riesgos.md) · [`mapa_calor_riesgos.png`](./evidencias/mapa_calor_riesgos.png) | Controles ISO/NIST/CIS, **matriz de riesgos 5×5 (18 escenarios)**, mapa de calor, priorización justificada y respuesta a incidentes. |
 | 🏷️ `evidencias/` | [`05_registro_procedencia_datos.md`](./evidencias/05_registro_procedencia_datos.md) | **Qué es público y qué es generado**, con las reglas de generación. |
 | 📈 `evidencias/` | [`inventario_y_matriz_riesgos.xlsx`](./evidencias/inventario_y_matriz_riesgos.xlsx) | Inventario, matriz, tabla relacional y amenazas en hoja de cálculo con fórmulas. |
@@ -40,7 +40,7 @@ Documentos de apoyo: [`PROPUESTA_ENTREGABLE_01.md`](./PROPUESTA_ENTREGABLE_01.md
 
 [![Diagrama general del entorno tecnológico inicial de la IES](./evidencias/diagrama_entorno_inicial_ies.png)](./evidencias/diagrama_entorno_inicial_ies.png)
 
-Versión editable: [`diagrama_entorno_inicial_ies.drawio`](./evidencias/diagrama_entorno_inicial_ies.drawio) · [abrir en draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FEdi-fran%2F2627-SI-Guillin-Edilson%2Fmain%2Fentregas%2Fentrega-01-fundamentos-y-riesgos%2Fevidencias%2Fdiagrama_entorno_inicial_ies.drawio).
+Versión editable: [`diagrama_entorno_inicial_ies.drawio.png`](./evidencias/diagrama_entorno_inicial_ies.drawio.png) · [abrir en draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FEdi-fran%2F2627-SI-Guillin-Edilson%2Fmain%2Fentregas%2Fentrega-01-fundamentos-y-riesgos%2Fevidencias%2Fdiagrama_entorno_inicial_ies.drawio.png).
 
 ---
 
@@ -48,7 +48,7 @@ Versión editable: [`diagrama_entorno_inicial_ies.drawio`](./evidencias/diagrama
 
 | Criterio | Pts | Dónde se cumple | Estado |
 | :--- | :-: | :--- | :---: |
-| **Organización, activos y diagrama inicial** | 2 | Contexto en el informe (Resultados, sección 1); 18 activos con CID en [Evidencia 02](./evidencias/02_inventario_y_clasificacion_activos_cid.md); diagrama en [Evidencia 03](./evidencias/03_diagrama_general_entorno_inicial.md) y `.drawio` | ✅ |
+| **Organización, activos y diagrama inicial** | 2 | Contexto en el informe (Resultados, sección 1); 18 activos con CID en [Evidencia 02](./evidencias/02_inventario_y_clasificacion_activos_cid.md); diagrama en [Evidencia 03](./evidencias/03_diagrama_general_entorno_inicial.md) y `.drawio.png` | ✅ |
 | **Fundamentos, estándares y controles** | 1 | 8 fundamentos aplicados; ISO/IEC 27001/27002, NIST CSF 2.0 y CIS v8.1; **justificación de controles** en [Evidencia 04 §4.1](./evidencias/04_tablas_controles_y_matriz_riesgos.md) | ✅ |
 | **Matriz y priorización de riesgos** | 3 | Activo, amenaza, vulnerabilidad, `P`, `I`, `NR`, nivel y **estrategia de tratamiento con plazo** ([Evidencia 04 §9](./evidencias/04_tablas_controles_y_matriz_riesgos.md)); justificación de P e I; **criterios de priorización** y hoja de ruta (§11) | ✅ |
 | **Informe y evidencias** | 1 | PDF en hoja membretada UEA, APA 7, con referencias, resultados, conclusiones parciales y anexos | ✅ |

@@ -6,9 +6,9 @@
 
 ![Diagrama del entorno inicial](./diagrama_entorno_inicial_ies.png)
 
-Archivos: [`diagrama_entorno_inicial_ies.png`](./diagrama_entorno_inicial_ies.png) · [`diagrama_entorno_inicial_ies.svg`](./diagrama_entorno_inicial_ies.svg) · editable en Draw.io: [`diagrama_entorno_inicial_ies.drawio`](./diagrama_entorno_inicial_ies.drawio).
+Archivos: [`diagrama_entorno_inicial_ies.png`](./diagrama_entorno_inicial_ies.png) · [`diagrama_entorno_inicial_ies.svg`](./diagrama_entorno_inicial_ies.svg) · editable en Draw.io: [`diagrama_entorno_inicial_ies.drawio.png`](./diagrama_entorno_inicial_ies.drawio.png).
 
-> GitHub muestra el `.drawio` como código XML porque no dibuja ese formato; la imagen de arriba es el mismo diagrama. El `.svg` lleva el diagrama incrustado, así que también se abre editable en draw.io. Para abrir el `.drawio`: **[abrir el diagrama en draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FEdi-fran%2F2627-SI-Guillin-Edilson%2Fmain%2Fentregas%2Fentrega-01-fundamentos-y-riesgos%2Fevidencias%2Fdiagrama_entorno_inicial_ies.drawio)**, o descargarlo y abrirlo en https://app.diagrams.net (*Archivo → Abrir desde → Dispositivo*).
+> El archivo `diagrama_entorno_inicial_ies.drawio.png` es una imagen que lleva el diagrama incrustado: GitHub lo muestra como imagen y draw.io lo abre editable (https://app.diagrams.net → *Archivo → Abrir desde → Dispositivo*). El `.svg` también se abre editable.
 
 ## Diagrama por capas (Mermaid)
 
