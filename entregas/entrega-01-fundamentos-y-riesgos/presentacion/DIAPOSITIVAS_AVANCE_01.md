@@ -133,11 +133,11 @@ Críticos: R-01 phishing, R-02 ransomware, R-04 ataque al portal.
 
 ## 9. Priorización y respuesta a incidentes
 
-| Horizonte | Riesgos | Acciones |
-| :--- | :--- | :--- |
-| 0–30 días (inmediato) | R-01, R-02, R-03, R-04 | MFA para personal y docentes, copia inmutable de respaldos, doble aprobación de cambios de nota y protección del portal. |
-| 1–3 meses (corto plazo) | R-05, R-06, R-07, R-08, R-10, R-11, R-17 | Anti-DDoS para matrículas, control de exportaciones, validación de certificado Wi-Fi, VLAN de laboratorios, segundo enlace, protocolo de mesa de ayuda y canal oficial contra avisos falsos. |
-| 3–6 meses (mediano plazo) | R-09, R-12, R-13, R-14, R-15, R-16, R-18 | Revisión de nube y proveedores, energía e incendio, aislamiento BYOD y actualización del repositorio. |
+| Horizonte | Riesgos |
+| :--- | :--- |
+| 0–30 días (inmediato) | R-01, R-02, R-03, R-04 |
+| 1–3 meses (corto plazo) | R-05, R-06, R-07, R-08, R-10, R-11, R-17 |
+| 3–6 meses (mediano plazo) | R-09, R-12, R-13, R-14, R-15, R-16, R-18 |
 
 **Si ocurre un ransomware:** 1. Detectar y reportar → 2. Contener → 3. Conservar evidencias → 4. Erradicar → 5. Recuperar → 6. Comunicar y aprender
 

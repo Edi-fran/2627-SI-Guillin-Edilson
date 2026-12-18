@@ -190,11 +190,7 @@ Clasificadas también por su efecto en el sistema: intercepción, modificación,
 
 **Criterios, en este orden:** (1) nivel de riesgo P × I; (2) a igual nivel, el que tenga impacto 5; (3) costo y esfuerzo: si el control es barato y rápido, se adelanta aunque el riesgo sea Alto.
 
-| Horizonte | Riesgos | Acciones |
-| :--- | :--- | :--- |
-| 0–30 días (inmediato) | R-01, R-02, R-03, R-04 | MFA para personal y docentes, copia inmutable de respaldos, doble aprobación de cambios de nota y protección del portal. |
-| 1–3 meses (corto plazo) | R-05, R-06, R-07, R-08, R-10, R-11, R-17 | Anti-DDoS para matrículas, control de exportaciones, validación de certificado Wi-Fi, VLAN de laboratorios, segundo enlace, protocolo de mesa de ayuda y canal oficial contra avisos falsos. |
-| 3–6 meses (mediano plazo) | R-09, R-12, R-13, R-14, R-15, R-16, R-18 | Revisión de nube y proveedores, energía e incendio, aislamiento BYOD y actualización del repositorio. |
+La hoja de ruta por horizonte (0–30 días, 1–3 meses y 3–6 meses) está en el informe, sección *Priorización justificada (3.4)*.
 
 **Riesgo prioritario: R-02 (ransomware, NR 20).** Empata con R-01 en nivel, pero su impacto es 5: dejaría a la sede sin portal, sin BD académica y sin respaldos para recuperarse. R-01 (phishing) va en el mismo horizonte porque su control, el MFA, es rápido y barato.
 
@@ -211,11 +207,4 @@ Clasificadas también por su efecto en el sistema: intercepción, modificación,
 
 ## 12. Plan básico de respuesta ante incidentes (ransomware)
 
-| Fase | Acción |
-| :--- | :--- |
-| Detectar y reportar | El usuario o el EDR reporta a la mesa de ayuda; TI confirma y abre un registro del incidente. |
-| Contener | Desconectar de la red el equipo o servidor afectado, sin reiniciarlo; bloquear cuentas comprometidas. |
-| Conservar evidencias | Guardar registros, capturas y la nota de rescate para el análisis y una posible denuncia. |
-| Erradicar | Identificar la vía de entrada, eliminar el malware y corregir la vulnerabilidad. |
-| Recuperar | Restaurar desde la copia inmutable verificada, empezando por portal y BD académica; no pagar el rescate. |
-| Comunicar y aprender | Informar a autoridades y, si hubo datos personales, aplicar lo que exige la LOPDP; actualizar la matriz. |
+Las seis fases (detectar y reportar, contener, conservar evidencias, erradicar, recuperar, y comunicar y aprender) se describen en el informe, sección *Plan básico de respuesta ante incidentes*.

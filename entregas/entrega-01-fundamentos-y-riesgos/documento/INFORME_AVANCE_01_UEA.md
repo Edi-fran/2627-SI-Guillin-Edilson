@@ -160,18 +160,18 @@ La Figura 1 muestra usuarios, áreas, red LAN, red inalámbrica, servidores, bas
 
 *Conceptos de seguridad aplicados al caso*
 
-| **Concepto**             | **Aplicación en la IES**                                                                                                                       | **Brecha en el modelo**                                                   |
-|--------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
-| Confidencialidad         | Solo Secretaría y el propio estudiante ven su expediente; el docente ve únicamente las notas de su curso (necesidad de conocer).               | Una credencial única robada expone portal, correo y Wi-Fi a la vez.       |
-| Integridad               | Una calificación cerrada solo cambia con una solicitud aprobada, y el cambio queda en la bitácora; ningún título se emite con notas alteradas. | Supuesto: cuentas docentes sin MFA pueden modificar notas si son robadas. |
-| Disponibilidad           | Portal y LMS deben estar disponibles en matrículas y en evaluaciones en línea (cerca de 1 900 estudiantes en línea).                           | Supuesto: un solo enlace WAN hacia la matriz y sin anti-DDoS.             |
-| Autenticación            | Algo que el usuario sabe (contraseña) más algo que tiene (app autenticadora) para portal y correo.                                             | Supuesto: MFA opcional; hoy basta la contraseña.                          |
-| Autorización             | Roles: estudiante, docente, secretaría, financiero y administrador, cada uno con mínimo privilegio.                                            | Supuesto: permisos heredados de cargos anteriores sin revisión periódica. |
-| Trazabilidad             | Debe quedar registro de quién cambió una nota, quién exportó datos y desde dónde.                                                              | Supuesto: logs dispersos por sistema, sin correlación central.            |
-| No repudio               | El docente no puede negar haber registrado una nota: firma con su cuenta nominal y hora del servidor; las actas se firman electrónicamente.    | Supuesto: actas aún impresas en algunas carreras.                         |
-| Continuidad de servicios | Si cae el centro de datos de la sede, los servicios críticos deben levantarse desde la matriz o la nube (BCP y DRP).                           | Supuesto: DRP sin pruebas periódicas.                                     |
+| **Concepto**             | **Aplicación en la IES**                                                                                                                       |
+|--------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
+| Confidencialidad         | Solo Secretaría y el propio estudiante ven su expediente; el docente ve únicamente las notas de su curso (necesidad de conocer).               |
+| Integridad               | Una calificación cerrada solo cambia con una solicitud aprobada, y el cambio queda en la bitácora; ningún título se emite con notas alteradas. |
+| Disponibilidad           | Portal y LMS deben estar disponibles en matrículas y en evaluaciones en línea (cerca de 1 900 estudiantes en línea).                           |
+| Autenticación            | Algo que el usuario sabe (contraseña) más algo que tiene (app autenticadora) para portal y correo.                                             |
+| Autorización             | Roles: estudiante, docente, secretaría, financiero y administrador, cada uno con mínimo privilegio.                                            |
+| Trazabilidad             | Debe quedar registro de quién cambió una nota, quién exportó datos y desde dónde.                                                              |
+| No repudio               | El docente no puede negar haber registrado una nota: firma con su cuenta nominal y hora del servidor; las actas se firman electrónicamente.    |
+| Continuidad de servicios | Si cae el centro de datos de la sede, los servicios críticos deben levantarse desde la matriz o la nube (BCP y DRP).                           |
 
-*Nota.* Elaboración propia a partir de Giménez Albacete (2023) y de las guías de estudio de las semanas 1 y 2 (UEA, 2026).
+*Nota.* Elaboración propia a partir de Giménez Albacete (2023) y de las guías de estudio de las semanas 1 y 2 (UEA, 2026). La brecha de cada concepto en el modelo está en la Evidencia 04, sección 1.
 
 ### Relación con modelos y estándares (2.2)
 
@@ -179,17 +179,17 @@ La Figura 1 muestra usuarios, áreas, red LAN, red inalámbrica, servidores, bas
 
 *Estándares y su uso en el caso*
 
-| **Estándar o modelo**    | **Qué aporta**                                                                                                                                          | **Uso en este caso**                                                                                                           |
-|--------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
-| ISO/IEC 27001:2022       | Requisitos del SGSI: contexto (cl. 4), liderazgo (cl. 5), valoración y tratamiento de riesgos (cl. 6.1.2 y 6.1.3), operación (cl. 8) y mejora (cl. 10). | Marco de gestión. Este avance cubre contexto, inventario y valoración de riesgos de la sede.                                   |
-| ISO/IEC 27002:2022       | 93 controles en 4 temas: organizacionales (5.x), de personas (6.x), físicos (7.x) y tecnológicos (8.x).                                                 | Catálogo de donde salen los controles: 8.5 autenticación segura, 8.13 respaldo, 8.22 segregación de redes, 6.3 concienciación. |
-| ISO/IEC 27005:2022       | Guía para gestionar riesgos de seguridad de la información.                                                                                             | Método de la matriz: identificar, analizar (P × I), evaluar y tratar.                                                          |
-| NIST CSF 2.0             | Funciones Gobernar, Identificar, Proteger, Detectar, Responder y Recuperar.                                                                             | Ubica cada control en una función y subcategoría.                                                                              |
-| CIS Controls v8.1        | Controles priorizados; IG2 para organizaciones con área de TI dedicada y datos sensibles.                                                               | Una institución grande con área de TI propia encaja en IG2.                                                                    |
-| LOPDP y buenas prácticas | La LOPDP exige medidas proporcionales al riesgo sobre datos personales; NIST SP 800-30 aporta escalas de valoración.                                    | Justifica tratar como prioritarios los riesgos sobre datos de estudiantes.                                                     |
-| Políticas internas       | Política de seguridad de enfoque prohibitivo y políticas de uso aceptable, contraseñas, respaldo y acceso remoto.                                       | Se proponen como base de gobierno; el estado real de las políticas de la institución no se conoce.                             |
+| **Estándar o modelo**    | **Uso en este caso**                                                                                                           |
+|--------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| ISO/IEC 27001:2022       | Marco de gestión. Este avance cubre contexto, inventario y valoración de riesgos de la sede.                                   |
+| ISO/IEC 27002:2022       | Catálogo de donde salen los controles: 8.5 autenticación segura, 8.13 respaldo, 8.22 segregación de redes, 6.3 concienciación. |
+| ISO/IEC 27005:2022       | Método de la matriz: identificar, analizar (P × I), evaluar y tratar.                                                          |
+| NIST CSF 2.0             | Ubica cada control en una función y subcategoría.                                                                              |
+| CIS Controls v8.1        | Una institución grande con área de TI propia encaja en IG2.                                                                    |
+| LOPDP y buenas prácticas | Justifica tratar como prioritarios los riesgos sobre datos de estudiantes.                                                     |
+| Políticas internas       | Se proponen como base de gobierno; el estado real de las políticas de la institución no se conoce.                             |
 
-*Nota.* Fuentes: ISO & IEC (2022a, 2022b, 2022c), NIST (2024), CIS (2024) y Asamblea Nacional del Ecuador (2021).
+*Nota.* Fuentes: ISO & IEC (2022a, 2022b, 2022c), NIST (2024), CIS (2024) y Asamblea Nacional del Ecuador (2021). Lo que aporta cada estándar está en la Evidencia 04, sección 2.
 
 Se propone una política de seguridad de enfoque prohibitivo, en la que todo lo no permitido queda denegado, y se separa la política de los mecanismos que la hacen cumplir: autenticación multifactor (MFA), listas de control de acceso, certificados y cifrado. Por su tamaño y por tener un área de TI propia, la institución encaja en el grupo de implementación IG2 de CIS.
 
@@ -199,41 +199,41 @@ Se propone una política de seguridad de enfoque prohibitivo, en la que todo lo 
 
 *Medidas de seguridad propuestas*
 
-| **Medida**                | **Tipo** | **Propuesta para el caso**                                                                                            | **ISO 27002**   |
-|---------------------------|----------|-----------------------------------------------------------------------------------------------------------------------|-----------------|
-| Control de acceso físico  | Física   | Tarjeta y registro de ingreso al centro de datos y cuartos de telecomunicaciones; cámaras en accesos.                 | 7.2, 7.4        |
-| Protección de equipos     | Física   | Energía ininterrumpida, generador probado mensualmente, climatización redundante y anclaje de equipos de laboratorio. | 7.8, 7.11       |
-| Copias de seguridad       | Lógica   | Esquema 3-2-1 con una copia inmutable en la nube; prueba de restauración trimestral.                                  | 8.13            |
-| Antivirus o EDR           | Lógica   | EDR en servidores y equipos administrativos; congelamiento de imagen en laboratorios.                                 | 8.7             |
-| Actualización de sistemas | Lógica   | Ventanas de parcheo mensuales y gestión de vulnerabilidades en servicios expuestos.                                   | 8.8             |
-| Gestión de contraseñas    | Lógica   | MFA obligatorio para docentes y personal, y progresivo para estudiantes; contraseñas de 12 o más caracteres.          | 5.17, 8.5       |
-| Políticas de usuarios     | Lógica   | Roles por cargo, revisión semestral de permisos y baja automática al terminar la relación.                            | 5.15, 5.18, 8.2 |
-| Registro de eventos       | Lógica   | Centralizar logs de portal, directorio y BD en un SIEM y guardarlos 12 meses.                                         | 8.15, 8.16      |
-| Segmentación de red       | Lógica   | VLAN separadas para laboratorios, Wi-Fi estudiantes, personal, servidores y gestión.                                  | 8.22            |
-| Cifrado de información    | Lógica   | TLS en todos los servicios, cifrado de BD con datos personales y de respaldos.                                        | 8.24            |
+| **Medida**                | **Tipo** | **ISO 27002**   |
+|---------------------------|----------|-----------------|
+| Control de acceso físico  | Física   | 7.2, 7.4        |
+| Protección de equipos     | Física   | 7.8, 7.11       |
+| Copias de seguridad       | Lógica   | 8.13            |
+| Antivirus o EDR           | Lógica   | 8.7             |
+| Actualización de sistemas | Lógica   | 8.8             |
+| Gestión de contraseñas    | Lógica   | 5.17, 8.5       |
+| Políticas de usuarios     | Lógica   | 5.15, 5.18, 8.2 |
+| Registro de eventos       | Lógica   | 8.15, 8.16      |
+| Segmentación de red       | Lógica   | 8.22            |
+| Cifrado de información    | Lógica   | 8.24            |
 
-*Nota.* Elaboración propia con base en ISO & IEC (2022b).
+*Nota.* Elaboración propia con base en ISO & IEC (2022b). Cómo se aplica cada medida en la sede: Evidencia 04, sección 3.
 
 ### Tabla relacional de activos, amenazas y controles (2.4)
 
 **Tabla 7**
 
-*Relación entre activos, amenazas, vulnerabilidades, impactos y controles*
+*Relación entre activos, amenazas y controles*
 
-| **Activo**      | **Amenaza**                                           | **Vulnerabilidad**                                                          | **Impacto**                                      | **Control ISO / CIS**                | **NIST CSF 2.0**   |
-|-----------------|-------------------------------------------------------|-----------------------------------------------------------------------------|--------------------------------------------------|--------------------------------------|--------------------|
-| ACT-06 / ACT-05 | Phishing y robo de credenciales                       | Credencial única para todos los servicios; MFA no obligatorio (supuesto)    | Acceso a correo, portal y Wi-Fi de la víctima    | ISO 8.5, 6.3 / CIS 6.3–6.5, 14       | PR.AA-03, PR.AT-01 |
-| ACT-07 / ACT-17 | Ransomware                                            | Respaldos en la misma red; sin copia inmutable (supuesto)                   | Servicios de la sede detenidos; pérdida de datos | ISO 8.13, 8.22, 8.7 / CIS 11, 12, 10 | PR.DS-11, RC.RP-01 |
-| ACT-01          | Ataque al portal (relleno de credenciales, inyección) | Sin limitación de intentos ni WAF (supuesto)                                | Exposición de datos y trámites fraudulentos      | ISO 8.26, 8.28 / CIS 16              | ID.RA-01, PR.PS-02 |
-| ACT-02          | Alteración de calificaciones                          | Cuentas docentes sin MFA; cambios sin doble aprobación (supuesto)           | Títulos con notas falsas; daño a la fe pública   | ISO 5.15, 8.5, 8.15 / CIS 6, 8       | PR.AA-05, DE.CM-03 |
-| ACT-13          | Fuga por usuario interno                              | Exportación masiva sin registro (supuesto)                                  | Sanciones LOPDP y daño a estudiantes             | ISO 5.34, 8.12, 8.15 / CIS 3         | PR.DS-01, DE.CM-03 |
-| ACT-11          | Punto de acceso falso (evil twin)                     | Clientes que no validan el certificado del servidor (instructivo Linux, F3) | Captura de la credencial única                   | ISO 8.20, 8.24 / CIS 12              | PR.IR-01, PR.DS-02 |
-| ACT-08 / ACT-10 | Movimiento lateral desde laboratorios                 | Segmentación insuficiente (supuesto)                                        | Acceso a servidores administrativos              | ISO 8.22 / CIS 12                    | PR.IR-01           |
-| ACT-16          | Caída del enlace WAN                                  | Un solo enlace hacia la matriz (supuesto)                                   | Sede sin sistemas centralizados                  | ISO 8.14, 5.30 / CIS 12              | PR.IR-03           |
-| ACT-04          | Mala configuración en la nube                         | Permisos de almacenamiento sin revisión (supuesto)                          | Exposición de material y entregas de estudiantes | ISO 5.23, 8.9 / CIS 4, 3             | GV.SC-07, PR.PS-01 |
-| ACT-15          | Terceros que tratan datos                             | Contratos sin cláusulas de protección de datos (supuesto)                   | Fuga de datos de aspirantes y graduados          | ISO 5.19–5.21 / CIS 15               | GV.SC-05           |
+| **Activo**      | **Amenaza**                                           | **Control ISO / CIS**                | **NIST CSF 2.0**   |
+|-----------------|-------------------------------------------------------|--------------------------------------|--------------------|
+| ACT-06 / ACT-05 | Phishing y robo de credenciales                       | ISO 8.5, 6.3 / CIS 6.3–6.5, 14       | PR.AA-03, PR.AT-01 |
+| ACT-07 / ACT-17 | Ransomware                                            | ISO 8.13, 8.22, 8.7 / CIS 11, 12, 10 | PR.DS-11, RC.RP-01 |
+| ACT-01          | Ataque al portal (relleno de credenciales, inyección) | ISO 8.26, 8.28 / CIS 16              | ID.RA-01, PR.PS-02 |
+| ACT-02          | Alteración de calificaciones                          | ISO 5.15, 8.5, 8.15 / CIS 6, 8       | PR.AA-05, DE.CM-03 |
+| ACT-13          | Fuga por usuario interno                              | ISO 5.34, 8.12, 8.15 / CIS 3         | PR.DS-01, DE.CM-03 |
+| ACT-11          | Punto de acceso falso (evil twin)                     | ISO 8.20, 8.24 / CIS 12              | PR.IR-01, PR.DS-02 |
+| ACT-08 / ACT-10 | Movimiento lateral desde laboratorios                 | ISO 8.22 / CIS 12                    | PR.IR-01           |
+| ACT-16          | Caída del enlace WAN                                  | ISO 8.14, 5.30 / CIS 12              | PR.IR-03           |
+| ACT-04          | Mala configuración en la nube                         | ISO 5.23, 8.9 / CIS 4, 3             | GV.SC-07, PR.PS-01 |
+| ACT-15          | Terceros que tratan datos                             | ISO 5.19–5.21 / CIS 15               | GV.SC-05           |
 
-*Nota.* Controles verificados en ISO & IEC (2022b), CIS (2024) y NIST (2024).
+*Nota.* Controles verificados en ISO & IEC (2022b), CIS (2024) y NIST (2024). La vulnerabilidad y el impacto de cada fila están en la Evidencia 04, sección 4.
 
 El MFA (ISO 8.5) va primero porque la credencial única multiplica el daño de cada robo, y un segundo factor corta la mayoría de accesos con credenciales robadas. La copia inmutable 3-2-1 (ISO 8.13) es lo único que garantiza recuperar la sede ante *ransomware*: otros controles reducen la probabilidad, pero no aseguran la recuperación. La doble aprobación de cambios de nota protege los títulos con un ajuste de procedimiento, sin costo tecnológico. Exigir la validación del certificado en la red inalámbrica corrige una práctica que aparece en el instructivo público para Linux (IES, s.f.-b) y que expone la credencial a puntos de acceso falsos.
 
@@ -247,25 +247,25 @@ Además de su origen, cada amenaza se clasifica por su efecto en el sistema: int
 
 *Amenazas identificadas*
 
-| **Amenaza**                              | **Naturaleza** | **Origen**      | **Efecto**                  | **Cómo se presenta en el caso**                                                                                |
-|------------------------------------------|----------------|-----------------|-----------------------------|----------------------------------------------------------------------------------------------------------------|
-| Malware / ransomware                     | Lógica         | Externa         | Interrupción y modificación | Ingresa por correo, laboratorios o equipos BYOD y cifra servidores de la sede.                                 |
-| Phishing                                 | Lógica         | Externa         | Intercepción                | Correos masivos a unas 25 000 cuentas que imitan avisos de matrícula, becas o del propio correo institucional. |
-| Robo de credenciales                     | Lógica         | Externa         | Intercepción                | Una sola contraseña abre portal, correo, plataforma académica y Wi-Fi.                                         |
-| Ingeniería social                        | Lógica         | Externa         | Intercepción                | Llamada a la mesa de ayuda haciéndose pasar por un docente para restablecer su clave.                          |
-| Accesos no autorizados                   | Lógica         | Interna/Externa | Intercepción y modificación | Cuentas docentes o administrativas usadas por terceros para ver o cambiar datos.                               |
-| Ataques a servicios web y DDoS           | Lógica         | Externa         | Interrupción y generación   | Relleno de credenciales o inyección contra el portal; botnets que lo saturan en matrículas.                    |
-| Ataques a bases de datos                 | Lógica         | Interna/Externa | Intercepción y modificación | Consulta, exportación o alteración masiva de la BD académica.                                                  |
-| Interceptación inalámbrica               | Lógica         | Externa         | Intercepción                | Punto de acceso falso con el mismo nombre que la red de estudiantes para capturar credenciales.                |
-| Fake news y deepfakes                    | Lógica         | Externa         | Generación                  | Comunicados falsos de becas o matrícula y audios o videos que suplantan a autoridades.                         |
-| Fallas de configuración                  | Lógica         | Interna         | Intercepción                | Permisos abiertos en el almacenamiento en la nube del LMS.                                                     |
-| Errores humanos y pérdida de información | Lógica         | Interna         | Modificación e interrupción | Registro equivocado de notas, borrado accidental o respaldos que no restauran.                                 |
-| Acceso físico no autorizado              | Física         | Interna/Externa | Intercepción                | Ingreso al centro de datos o a un cuarto de telecomunicaciones; equipo desbloqueado en una oficina.            |
-| Interceptación física de la red          | Física         | Interna         | Intercepción                | Equipo en modo bridge conectado entre un switch y un servidor en un punto de red expuesto.                     |
-| Incendio y falla de servicios auxiliares | Física         | Externa         | Interrupción                | Fuego, corte eléctrico prolongado o falla de climatización en el centro de datos.                              |
-| Robo o daño de equipos                   | Física         | Interna/Externa | Interrupción                | Robo de equipos de laboratorio o daño por golpes y líquidos.                                                   |
+| **Amenaza**                              | **Naturaleza** | **Origen**      | **Efecto**                  |
+|------------------------------------------|----------------|-----------------|-----------------------------|
+| Malware / ransomware                     | Lógica         | Externa         | Interrupción y modificación |
+| Phishing                                 | Lógica         | Externa         | Intercepción                |
+| Robo de credenciales                     | Lógica         | Externa         | Intercepción                |
+| Ingeniería social                        | Lógica         | Externa         | Intercepción                |
+| Accesos no autorizados                   | Lógica         | Interna/Externa | Intercepción y modificación |
+| Ataques a servicios web y DDoS           | Lógica         | Externa         | Interrupción y generación   |
+| Ataques a bases de datos                 | Lógica         | Interna/Externa | Intercepción y modificación |
+| Interceptación inalámbrica               | Lógica         | Externa         | Intercepción                |
+| Fake news y deepfakes                    | Lógica         | Externa         | Generación                  |
+| Fallas de configuración                  | Lógica         | Interna         | Intercepción                |
+| Errores humanos y pérdida de información | Lógica         | Interna         | Modificación e interrupción |
+| Acceso físico no autorizado              | Física         | Interna/Externa | Intercepción                |
+| Interceptación física de la red          | Física         | Interna         | Intercepción                |
+| Incendio y falla de servicios auxiliares | Física         | Externa         | Interrupción                |
+| Robo o daño de equipos                   | Física         | Interna/Externa | Interrupción                |
 
-*Nota.* Clasificación por efecto tomada de la guía de estudio de la semana 3 (UEA, 2026).
+*Nota.* Clasificación por efecto tomada de la guía de estudio de la semana 3 (UEA, 2026). Cómo se presenta cada amenaza en la sede: Evidencia 04, sección 5.
 
 ### Ataques a gran escala y su relación con el caso
 
@@ -273,13 +273,13 @@ Además de su origen, cada amenaza se clasifica por su efecto en el sistema: int
 
 *Casos de ataques y lección para la IES*
 
-| **Caso**                                  | **Qué ocurrió**                                                                                  | **Lección para la IES**                                                                     |
-|-------------------------------------------|--------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
-| Estonia, 2007                             | Ataques DDoS dejaron fuera de servicio portales del gobierno y la banca.                         | Un portal de matrículas sin protección anti-DDoS puede caer en el peor momento (R-05).      |
-| Stuxnet, 2010                             | Malware introducido por USB dañó equipos industriales aprovechando vulnerabilidades de día cero. | Los medios extraíbles en laboratorios y oficinas son una vía real de ingreso (R-02, R-08).  |
-| DDoS de 2016 (botnet de dispositivos IoT) | Una botnet de cámaras y routers inseguros afectó grandes servicios en Norteamérica y Europa.     | Los dispositivos BYOD e IoT del campus pueden terminar formando parte de una botnet (R-14). |
+| **Caso**                                  | **Lección para la IES**                                                                     |
+|-------------------------------------------|---------------------------------------------------------------------------------------------|
+| Estonia, 2007                             | Un portal de matrículas sin protección anti-DDoS puede caer en el peor momento (R-05).      |
+| Stuxnet, 2010                             | Los medios extraíbles en laboratorios y oficinas son una vía real de ingreso (R-02, R-08).  |
+| DDoS de 2016 (botnet de dispositivos IoT) | Los dispositivos BYOD e IoT del campus pueden terminar formando parte de una botnet (R-14). |
 
-*Nota.* Casos tomados de la guía de estudio de la semana 4 (UEA, 2026).
+*Nota.* Casos tomados de la guía de estudio de la semana 4 (UEA, 2026). Qué ocurrió en cada caso: Evidencia 04, sección 6.
 
 ### Perfil de posibles atacantes (3.2)
 
@@ -287,16 +287,18 @@ Además de su origen, cada amenaza se clasifica por su efecto en el sistema: int
 
 *Perfiles de atacantes*
 
-| **Perfil**                      | **Motivación o comportamiento**                                                   | **Probabilidad** | **Riesgos**      |
-|---------------------------------|-----------------------------------------------------------------------------------|------------------|------------------|
-| Usuario interno negligente      | Personal o docente que cae en phishing o envía datos por error.                   | Alta             | R-01, R-14       |
-| Usuario interno malintencionado | Funcionario que vende datos o altera notas a cambio de dinero.                    | Media            | R-03, R-06       |
-| Atacante externo                | Busca servicios expuestos como el portal o el LMS.                                | Media            | R-04, R-09       |
-| Ciberdelincuente                | Grupo de ransomware que ataca universidades por su volumen de datos.              | Alta             | R-02             |
-| Bot automatizado                | Relleno de credenciales y saturación del portal.                                  | Muy alta         | R-04, R-05       |
-| Competidor desleal              | Interés en la base de aspirantes del CRM.                                         | Baja             | R-13             |
-| Actor oportunista               | Estudiante curioso que prueba la red desde un laboratorio o monta un Wi-Fi falso. | Media            | R-07, R-08, R-16 |
-| Estafador / desinformador       | Difunde avisos falsos o deepfakes para cobrar pagos o dañar la reputación.        | Media            | R-17             |
+| **Perfil**                      | **Probabilidad de actuar** | **Riesgos asociados** |
+|---------------------------------|----------------------------|-----------------------|
+| Usuario interno negligente      | Alta                       | R-01, R-14            |
+| Usuario interno malintencionado | Media                      | R-03, R-06            |
+| Atacante externo                | Media                      | R-04, R-09            |
+| Ciberdelincuente                | Alta                       | R-02                  |
+| Bot automatizado                | Muy alta                   | R-04, R-05            |
+| Competidor desleal              | Baja                       | R-13                  |
+| Actor oportunista               | Media                      | R-07, R-08, R-16      |
+| Estafador / desinformador       | Media                      | R-17                  |
+
+*Nota.* La motivación de cada perfil está en la Evidencia 04, sección 7.
 
 ### Escalas de valoración
 
@@ -318,7 +320,7 @@ La probabilidad (P) y el impacto (I) se valoraron de 1 a 5. El nivel de riesgo e
 
 ### Matriz básica de riesgos (3.3)
 
-La Tabla 12 presenta los 18 escenarios con su valoración, la Tabla 13 el tratamiento de cada uno y la Tabla 14 la justificación de la probabilidad y el impacto.
+La Tabla 12 presenta los 18 escenarios con su valoración y la Tabla 13 el tratamiento de cada uno. La justificación de la probabilidad y el impacto de cada escenario está en la Evidencia 04, sección 9.1.
 
 **Tabla 12**
 
@@ -372,31 +374,6 @@ La Tabla 12 presenta los 18 escenarios con su valoración, la Tabla 13 el tratam
 | R-17   | Mitigar                 | Canal oficial único y verificable, aviso permanente de que la institución no pide claves ni pagos por mensajes, y respuesta rápida en redes.                          | 1–3 meses | Preventivo y de monitoreo |
 | R-18   | Mitigar y transferir    | Detección temprana, extinción por agente limpio, copia fuera del sitio y póliza de seguro.                                                                            | 3–6 meses | Preventivo y correctivo   |
 
-**Tabla 14**
-
-*Justificación de probabilidad e impacto*
-
-| **ID** | **Justificación**                                                                                                                                                            |
-|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R-01   | P5: las universidades reciben campañas de phishing todos los meses y hay unas 25 000 cuentas. I4: una cuenta robada abre correo, portal y Wi-Fi y sirve para nuevos fraudes. |
-| R-02   | P4: el sector educativo es uno de los más atacados por ransomware. I5: la sede quedaría sin sistemas y sin forma de recuperarlos.                                            |
-| R-03   | P3: se combina con R-01 y con el incentivo de estudiantes por aprobar. I5: compromete títulos y la fe pública de la universidad.                                             |
-| R-04   | P4: todo portal público recibe ataques automáticos diarios. I4: expone datos y permite trámites a nombre de otros.                                                           |
-| R-05   | P3: en cada periodo de matrícula hay picos de miles de accesos simultáneos. I4: estudiantes sin poder matricularse en plazo.                                                 |
-| R-06   | P3: muchos funcionarios con acceso a datos personales. I5: sanción LOPDP y daño a miles de estudiantes.                                                                      |
-| R-07   | P3: montar un AP falso con el mismo nombre es sencillo en un campus. I4: la credencial capturada abre todos los servicios.                                                   |
-| R-08   | P3: los estudiantes de carreras técnicas practican con herramientas de red. I4: podrían alcanzar servidores administrativos.                                                 |
-| R-09   | P2: los proveedores bloquean el acceso público por defecto, pero los errores ocurren. I4: entregas y datos de estudiantes expuestos.                                         |
-| R-10   | P3: cortes de fibra o del proveedor son habituales en el año. I4: la sede pierde los sistemas centralizados.                                                                 |
-| R-11   | P3: técnica frecuente en ataques recientes. I4: el atacante obtiene la credencial única de un docente o funcionario.                                                         |
-| R-12   | P2: hubo racionamientos eléctricos en Ecuador en 2024, aunque la sede cuenta con respaldo. I4: apagado del centro de datos.                                                  |
-| R-13   | P2: pocos proveedores tratan datos masivos. I4: fuga de datos de aspirantes y graduados con responsabilidad de la institución.                                               |
-| R-14   | P4: muchos dispositivos sin actualizar entran cada día. I2: con segmentación, el daño queda en la red de estudiantes.                                                        |
-| R-15   | P2: objetivo de poco interés económico. I3: daño reputacional, recuperable desde respaldo.                                                                                   |
-| R-16   | P2: hecho ocasional. I2: equipo sin datos sensibles y reemplazable.                                                                                                          |
-| R-17   | P3: campañas de estafa con avisos falsos de becas y pagos son frecuentes. I3: estudiantes engañados y daño reputacional acotado.                                             |
-| R-18   | P1: evento raro. I5: destrucción de servidores y respaldos locales.                                                                                                          |
-
 Resultaron **3 riesgos críticos, 7 altos, 7 moderados y 1 bajo**. La Figura 2 ubica cada riesgo en el mapa de calor.
 
 **Figura 2**
@@ -411,7 +388,7 @@ Resultaron **3 riesgos críticos, 7 altos, 7 moderados y 1 bajo**. La Figura 2 u
 
 Se aplicaron tres criterios en orden: (a) el nivel de riesgo P × I; (b) a igual nivel, el que tenga impacto 5; y (c) el costo y el esfuerzo, adelantando los controles baratos y rápidos aunque el riesgo sea alto y no crítico.
 
-**Tabla 15**
+**Tabla 14**
 
 *Hoja de ruta de tratamiento*
 
@@ -427,9 +404,9 @@ R-03 es alto (NR 15), pero se adelanta a 0–30 días porque su impacto es 5 y s
 
 ### Plan básico de respuesta ante incidentes
 
-Para el riesgo prioritario se propone la secuencia de la Tabla 16, basada en las recomendaciones de la guía de la semana 4 (UEA, 2026).
+Para el riesgo prioritario se propone la secuencia de la Tabla 15, basada en las recomendaciones de la guía de la semana 4 (UEA, 2026).
 
-**Tabla 16**
+**Tabla 15**
 
 *Respuesta ante un incidente de ransomware*
 
