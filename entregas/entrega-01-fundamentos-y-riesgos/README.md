@@ -36,6 +36,12 @@
 
 Documentos de apoyo: [`PROPUESTA_ENTREGABLE_01.md`](./PROPUESTA_ENTREGABLE_01.md) (diseño del entregable).
 
+### Diagrama general del entorno inicial
+
+[![Diagrama general del entorno tecnológico inicial de la IES](./evidencias/diagrama_entorno_inicial_ies.png)](./evidencias/diagrama_entorno_inicial_ies.png)
+
+Versión editable: [`diagrama_entorno_inicial_ies.drawio`](./evidencias/diagrama_entorno_inicial_ies.drawio) · [abrir en draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FEdi-fran%2F2627-SI-Guillin-Edilson%2Fmain%2Fentregas%2Fentrega-01-fundamentos-y-riesgos%2Fevidencias%2Fdiagrama_entorno_inicial_ies.drawio).
+
 ---
 
 ## 2. Cumplimiento de la rúbrica (10 puntos)
