@@ -1,1 +1,145 @@
-<mxfile host="app.diagrams.net"><diagram name="Entorno inicial" id="d1"><mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" page="1" pageWidth="1100" pageHeight="800"><root><mxCell id="0"/><mxCell id="1" parent="0"/><mxCell id="usr" value="Estudiantes y docentes&lt;br&gt;~9 300 grado Quito [P]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7E0;strokeColor=#B7950B;fontSize=11;" vertex="1" parent="1"><mxGeometry x="40" y="20" width="170" height="60" as="geometry"/></mxCell><mxCell id="online" value="Modalidad en línea&lt;br&gt;~1 900 estudiantes [P]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7E0;strokeColor=#B7950B;fontSize=11;" vertex="1" parent="1"><mxGeometry x="240" y="20" width="170" height="60" as="geometry"/></mxCell><mxCell id="lms" value="LMS en la nube [ACT-04]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F4EA;strokeColor=#2E8B57;fontSize=11;" vertex="1" parent="1"><mxGeometry x="440" y="20" width="170" height="60" as="geometry"/></mxCell><mxCell id="mail" value="Correo en la nube [ACT-05]&lt;br&gt;MFA no obligatorio (supuesto)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE3E1;strokeColor=#C0392B;fontSize=11;" vertex="1" parent="1"><mxGeometry x="640" y="20" width="170" height="60" as="geometry"/></mxCell><mxCell id="crm" value="CRM y bolsa de empleo [ACT-15]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1"><mxGeometry x="840" y="20" width="170" height="60" as="geometry"/></mxCell><mxCell id="inet" value="Internet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCE6F0;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1"><mxGeometry x="440" y="120" width="170" height="60" as="geometry"/></mxCell><mxCell id="isp" value="2 proveedores de Internet [ACT-16]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1"><mxGeometry x="440" y="210" width="170" height="60" as="geometry"/></mxCell><mxCell id="fw" value="Firewall + filtrado web" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F1E5;strokeColor=#2E8B57;fontSize=11;" vertex="1" parent="1"><mxGeometry x="440" y="300" width="170" height="60" as="geometry"/></mxCell><mxCell id="core" value="Núcleo LAN campus [ACT-10]&lt;br&gt;segmentación insuficiente (supuesto)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE3E1;strokeColor=#C0392B;fontSize=11;" vertex="1" parent="1"><mxGeometry x="390" y="390" width="300" height="60" as="geometry"/></mxCell><mxCell id="wan" value="Enlace WAN único a la matriz [ACT-16]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE3E1;strokeColor=#C0392B;fontSize=11;" vertex="1" parent="1"><mxGeometry x="780" y="300" width="170" height="60" as="geometry"/></mxCell><mxCell id="matriz" value="Matriz (otra ciudad)&lt;br&gt;sistemas centralizados" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCE6F0;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1"><mxGeometry x="780" y="210" width="170" height="60" as="geometry"/></mxCell><mxCell id="portal" value="Portal institucional [ACT-01]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1"><mxGeometry x="20" y="510" width="170" height="60" as="geometry"/></mxCell><mxCell id="bdacad" value="BD académica [ACT-02]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1"><mxGeometry x="20" y="610" width="170" height="60" as="geometry"/></mxCell><mxCell id="bdfin" value="BD financiera [ACT-03]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1"><mxGeometry x="200" y="610" width="170" height="60" as="geometry"/></mxCell><mxCell id="idp" value="Directorio identidades [ACT-06]&lt;br&gt;credencial única" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1"><mxGeometry x="200" y="510" width="170" height="60" as="geometry"/></mxCell><mxCell id="srv" value="Servidores virtualizados [ACT-07]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1"><mxGeometry x="380" y="510" width="170" height="60" as="geometry"/></mxCell><mxCell id="bkp" value="Respaldos [ACT-17]&lt;br&gt;sin copia inmutable" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE3E1;strokeColor=#C0392B;fontSize=11;" vertex="1" parent="1"><mxGeometry x="380" y="610" width="170" height="60" as="geometry"/></mxCell><mxCell id="ds" value="Repositorio [ACT-14]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1"><mxGeometry x="560" y="610" width="170" height="60" as="geometry"/></mxCell><mxCell id="labs" value="Laboratorios [ACT-08]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1"><mxGeometry x="560" y="510" width="170" height="60" as="geometry"/></mxCell><mxCell id="adm" value="Equipos docentes/admin [ACT-09]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1"><mxGeometry x="740" y="510" width="170" height="60" as="geometry"/></mxCell><mxCell id="wifi" value="Wi-Fi estudiantes 802.1X [ACT-11]&lt;br&gt;sin validar certificado (Linux)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE3E1;strokeColor=#C0392B;fontSize=11;" vertex="1" parent="1"><mxGeometry x="920" y="510" width="170" height="60" as="geometry"/></mxCell><mxCell id="byod" value="BYOD [ACT-12]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1"><mxGeometry x="920" y="610" width="170" height="60" as="geometry"/></mxCell><mxCell id="e0" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="usr" target="inet"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e1" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="online" target="inet"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e2" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="lms" target="inet"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e3" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="mail" target="inet"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e4" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="crm" target="inet"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e5" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="inet" target="isp"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e6" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="isp" target="fw"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e7" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="fw" target="core"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e8" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="wan"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e9" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="wan" target="matriz"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e10" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="portal"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e11" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="idp"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e12" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="srv"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e13" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="labs"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e14" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="adm"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e15" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="wifi"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e16" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="portal" target="bdacad"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e17" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="idp" target="bdfin"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e18" style="endArrow=classic;html=1;dashed=1;strokeColor=#4A6782;" edge="1" parent="1" source="srv" target="bkp"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e19" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="ds"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="e20" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="byod" target="wifi"><mxGeometry relative="1" as="geometry"/></mxCell><mxCell id="nota" value="IES anonimizada, Sede Quito · configuración interna generada: modelo académico, no representa la red real.&lt;br&gt;Rojo = control ausente o débil · Verde = control existente" style="text;html=1;fontSize=11;align=left;" vertex="1" parent="1"><mxGeometry x="20" y="710" width="700" height="40" as="geometry"/></mxCell></root></mxGraphModel></diagram></mxfile>
+<mxfile host="app.diagrams.net">
+  <diagram name="Entorno inicial" id="d1">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" page="1" pageWidth="1100" pageHeight="800">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="titulo" value="DIAGRAMA GENERAL DEL ENTORNO TECNOLÓGICO INICIAL — IES, SEDE QUITO (ESTADO ACTUAL)" style="text;html=1;fontSize=15;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="-40" width="1050" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="usr" value="Estudiantes y docentes&lt;br&gt;~9 300 grado Quito [P]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7E0;strokeColor=#B7950B;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="online" value="Modalidad en línea&lt;br&gt;~1 900 estudiantes [P]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7E0;strokeColor=#B7950B;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="240" y="20" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="lms" value="LMS en la nube [ACT-04]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F4EA;strokeColor=#2E8B57;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="440" y="20" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="mail" value="Correo en la nube [ACT-05]&lt;br&gt;MFA no obligatorio (supuesto)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE3E1;strokeColor=#C0392B;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="640" y="20" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="crm" value="CRM y bolsa de empleo [ACT-15]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="840" y="20" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="inet" value="Internet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCE6F0;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="440" y="120" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="isp" value="2 proveedores de Internet [ACT-16]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="440" y="210" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="fw" value="Firewall + filtrado web" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E3F1E5;strokeColor=#2E8B57;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="440" y="300" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="core" value="Núcleo LAN campus [ACT-10]&lt;br&gt;segmentación insuficiente (supuesto)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE3E1;strokeColor=#C0392B;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="390" y="390" width="300" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="wan" value="Enlace WAN único a la matriz [ACT-16]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE3E1;strokeColor=#C0392B;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="780" y="300" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="matriz" value="Matriz (otra ciudad)&lt;br&gt;sistemas centralizados" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DCE6F0;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="780" y="210" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="portal" value="Portal institucional [ACT-01]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="20" y="510" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="bdacad" value="BD académica [ACT-02]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="20" y="610" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="bdfin" value="BD financiera [ACT-03]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="200" y="610" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="idp" value="Directorio identidades [ACT-06]&lt;br&gt;credencial única" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FDEBD0;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="200" y="510" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="srv" value="Servidores virtualizados [ACT-07]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="510" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="bkp" value="Respaldos [ACT-17]&lt;br&gt;sin copia inmutable" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE3E1;strokeColor=#C0392B;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="380" y="610" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="ds" value="Repositorio [ACT-14]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="560" y="610" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="labs" value="Laboratorios [ACT-08]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="560" y="510" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="adm" value="Equipos docentes/admin [ACT-09]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="740" y="510" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="wifi" value="Wi-Fi estudiantes 802.1X [ACT-11]&lt;br&gt;sin validar certificado (Linux)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FBE3E1;strokeColor=#C0392B;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="920" y="510" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="byod" value="BYOD [ACT-12]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EEF3F8;strokeColor=#4A6782;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="920" y="610" width="170" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="e0" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="usr" target="inet">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="online" target="inet">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="lms" target="inet">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="mail" target="inet">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="crm" target="inet">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="inet" target="isp">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="isp" target="fw">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="fw" target="core">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="wan">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e9" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="wan" target="matriz">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e10" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="portal">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e11" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="idp">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e12" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="srv">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e13" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="labs">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e14" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="adm">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e15" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="wifi">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e16" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="portal" target="bdacad">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e17" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="idp" target="bdfin">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e18" style="endArrow=classic;html=1;dashed=1;strokeColor=#4A6782;" edge="1" parent="1" source="srv" target="bkp">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e19" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="core" target="ds">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e20" style="endArrow=classic;html=1;strokeColor=#4A6782;" edge="1" parent="1" source="byod" target="wifi">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="nota" value="IES anonimizada, Sede Quito · configuración interna generada: modelo académico, no representa la red real.&lt;br&gt;Rojo = control ausente o débil · Verde = control existente" style="text;html=1;fontSize=11;align=left;" vertex="1" parent="1">
+          <mxGeometry x="20" y="710" width="700" height="40" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
