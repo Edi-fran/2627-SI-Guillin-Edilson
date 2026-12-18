@@ -52,7 +52,7 @@ Respetando el principio de **no escanear ni intervenir infraestructura real**, l
 
 | Producto | Archivo |
 | :--- | :--- |
-| Informe | [`documento/INFORME_AVANCE_01_UEA.pdf`](./documento/INFORME_AVANCE_01_UEA.pdf) · [`.md`](./documento/INFORME_AVANCE_01_UEA.md) · [`.docx`](./documento/INFORME_AVANCE_01_UEA.docx) |
-| Diapositivas | [`presentacion/DIAPOSITIVAS_AVANCE_01.pdf`](./presentacion/DIAPOSITIVAS_AVANCE_01.pdf) · [`.md`](./presentacion/DIAPOSITIVAS_AVANCE_01.md) · [`.pptx`](./presentacion/DIAPOSITIVAS_AVANCE_01.pptx) |
+| Informe | [`documento/INFORME_AVANCE_01_UEA.pdf`](./documento/INFORME_AVANCE_01_UEA.pdf) · [`.md`](./documento/INFORME_AVANCE_01_UEA.md) |
+| Diapositivas | [`presentacion/DIAPOSITIVAS_AVANCE_01.pdf`](./presentacion/DIAPOSITIVAS_AVANCE_01.pdf) · [`.md`](./presentacion/DIAPOSITIVAS_AVANCE_01.md) |
 | Guion | [`guion-video/GUION_EXPOSICION_AVANCE_01.md`](./guion-video/GUION_EXPOSICION_AVANCE_01.md) |
-| Evidencias | [`evidencias/`](./evidencias/) (01 a 05, Draw.io, imágenes y hoja de cálculo) |
+| Evidencias | [`evidencias/`](./evidencias/) (01 a 05, diagrama editable, mapa de calor y hoja de cálculo) |

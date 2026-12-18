@@ -24,12 +24,12 @@
 
 | Carpeta | Archivo | Descripción |
 | :--- | :--- | :--- |
-| 📄 `documento/` | [`INFORME_AVANCE_01_UEA.pdf`](./documento/INFORME_AVANCE_01_UEA.pdf) · [`.md`](./documento/INFORME_AVANCE_01_UEA.md) · [`.docx`](./documento/INFORME_AVANCE_01_UEA.docx) | Informe en hoja membretada UEA y formato APA 7: introducción, objetivos, desarrollo, resultados, conclusiones parciales, referencias y anexos. |
-| 📊 `presentacion/` | [`DIAPOSITIVAS_AVANCE_01.pdf`](./presentacion/DIAPOSITIVAS_AVANCE_01.pdf) · [`.md`](./presentacion/DIAPOSITIVAS_AVANCE_01.md) · [`.pptx`](./presentacion/DIAPOSITIVAS_AVANCE_01.pptx) | 11 diapositivas del avance (PDF para proyectar, fuente Marp y PowerPoint editable). |
+| 📄 `documento/` | [`INFORME_AVANCE_01_UEA.pdf`](./documento/INFORME_AVANCE_01_UEA.pdf) · [`.md`](./documento/INFORME_AVANCE_01_UEA.md) | Informe en hoja membretada UEA y formato APA 7: introducción, objetivos, desarrollo, resultados, conclusiones parciales, referencias y anexos. |
+| 📊 `presentacion/` | [`DIAPOSITIVAS_AVANCE_01.pdf`](./presentacion/DIAPOSITIVAS_AVANCE_01.pdf) · [`.md`](./presentacion/DIAPOSITIVAS_AVANCE_01.md) | 11 diapositivas del avance (PDF para proyectar y fuente Marp). |
 | 🎬 `guion-video/` | [`GUION_EXPOSICION_AVANCE_01.md`](./guion-video/GUION_EXPOSICION_AVANCE_01.md) | Guion cronometrado lámina por lámina (≈ 6 min 15 s). |
 | 🔎 `evidencias/` | [`01_fuentes_primarias_web_y_rendicion_cuentas_dic2026.md`](./evidencias/01_fuentes_primarias_web_y_rendicion_cuentas_dic2026.md) | Levantamiento pasivo de fuentes públicas 🟢 y contexto (1.1, 1.2). |
 | 🗂️ `evidencias/` | [`02_inventario_y_clasificacion_activos_cid.md`](./evidencias/02_inventario_y_clasificacion_activos_cid.md) | **18 activos** clasificados por Confidencialidad, Integridad y Disponibilidad. |
-| 🗺️ `evidencias/` | [`03_diagrama_general_entorno_inicial.md`](./evidencias/03_diagrama_general_entorno_inicial.md) · [`.drawio.png`](./evidencias/diagrama_entorno_inicial_ies.drawio.png) · [`.png`](./evidencias/diagrama_entorno_inicial_ies.png) · [`.svg`](./evidencias/diagrama_entorno_inicial_ies.svg) | Diagrama inicial (Mermaid, imagen y Draw.io editable) con leyenda de procedencia. |
+| 🗺️ `evidencias/` | [`03_diagrama_general_entorno_inicial.md`](./evidencias/03_diagrama_general_entorno_inicial.md) · [`.drawio.png`](./evidencias/diagrama_entorno_inicial_ies.drawio.png) | Diagrama inicial (Mermaid, imagen y Draw.io editable) con leyenda de procedencia. |
 | 🛡️ `evidencias/` | [`04_tablas_controles_y_matriz_riesgos.md`](./evidencias/04_tablas_controles_y_matriz_riesgos.md) · [`mapa_calor_riesgos.png`](./evidencias/mapa_calor_riesgos.png) | Controles ISO/NIST/CIS, **matriz de riesgos 5×5 (18 escenarios)**, mapa de calor, priorización justificada y respuesta a incidentes. |
 | 🏷️ `evidencias/` | [`05_registro_procedencia_datos.md`](./evidencias/05_registro_procedencia_datos.md) | **Qué es público y qué es generado**, con las reglas de generación. |
 | 📈 `evidencias/` | [`inventario_y_matriz_riesgos.xlsx`](./evidencias/inventario_y_matriz_riesgos.xlsx) | Inventario, matriz, tabla relacional y amenazas en hoja de cálculo con fórmulas. |
@@ -38,7 +38,7 @@ Documentos de apoyo: [`PROPUESTA_ENTREGABLE_01.md`](./PROPUESTA_ENTREGABLE_01.md
 
 ### Diagrama general del entorno inicial
 
-[![Diagrama general del entorno tecnológico inicial de la IES](./evidencias/diagrama_entorno_inicial_ies.png)](./evidencias/diagrama_entorno_inicial_ies.png)
+[![Diagrama general del entorno tecnológico inicial de la IES](./evidencias/diagrama_entorno_inicial_ies.drawio.png)](./evidencias/diagrama_entorno_inicial_ies.drawio.png)
 
 Versión editable: [`diagrama_entorno_inicial_ies.drawio.png`](./evidencias/diagrama_entorno_inicial_ies.drawio.png) · [abrir en draw.io](https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2FEdi-fran%2F2627-SI-Guillin-Edilson%2Fmain%2Fentregas%2Fentrega-01-fundamentos-y-riesgos%2Fevidencias%2Fdiagrama_entorno_inicial_ies.drawio.png).
 

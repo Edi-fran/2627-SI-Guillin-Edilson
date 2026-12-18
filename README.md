@@ -62,10 +62,10 @@ Metodología incremental: [entregas/README.md](entregas/README.md).
     ├── entrega-01-fundamentos-y-riesgos/      # Secciones 1, 2 y 3
     │   ├── README.md
     │   ├── PROPUESTA_ENTREGABLE_01.md
-    │   ├── documento/      # INFORME_AVANCE_01_UEA.pdf · .md · .docx
-    │   ├── presentacion/   # DIAPOSITIVAS_AVANCE_01.pdf · .md · .pptx
+    │   ├── documento/      # INFORME_AVANCE_01_UEA.pdf · .md
+    │   ├── presentacion/   # DIAPOSITIVAS_AVANCE_01.pdf · .md
     │   ├── guion-video/    # GUION_EXPOSICION_AVANCE_01.md
-    │   └── evidencias/     # 01 a 05 .md, diagrama .drawio.png/.png/.svg, mapa de calor, .xlsx
+    │   └── evidencias/     # 01 a 05 .md, diagrama .drawio.png, mapa de calor, .xlsx
     ├── entrega-02-seguridad-web/
     ├── entrega-03-seguridad-bases-datos/
     └── entrega-04-redes-y-propuesta-final/

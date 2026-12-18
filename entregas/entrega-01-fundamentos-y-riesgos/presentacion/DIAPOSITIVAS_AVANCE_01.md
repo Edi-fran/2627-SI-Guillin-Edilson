@@ -23,7 +23,7 @@ style: |
 **Universidad Estatal Amazónica** · Seguridad Informática (`UEA-L-UFPTI-015`)
 **Estudiante:** Edilson Francisco Guillin Carrion · **Paralelo:** B · **Docente:** Gustavo Fernández · Diciembre de 2026
 
-> Fuente editable del PDF. La versión para proyectar es [`DIAPOSITIVAS_AVANCE_01.pdf`](./DIAPOSITIVAS_AVANCE_01.pdf) (y [`.pptx`](./DIAPOSITIVAS_AVANCE_01.pptx)).
+> Fuente editable del PDF. La versión para proyectar es [`DIAPOSITIVAS_AVANCE_01.pdf`](./DIAPOSITIVAS_AVANCE_01.pdf).
 
 ---
 
@@ -62,7 +62,7 @@ style: |
 
 ## 3. Diagrama inicial del entorno
 
-![w:820](../evidencias/diagrama_entorno_inicial_ies.png)
+![w:820](../evidencias/diagrama_entorno_inicial_ies.drawio.png)
 
 - ⚠️ **Credencial única:** portal, correo, plataforma académica y Wi-Fi con la misma clave 🟢.
 - ⚠️ **Wi-Fi sin validar certificado:** el instructivo para Linux indica conectar sin CA 🟢.

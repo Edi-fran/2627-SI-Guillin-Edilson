@@ -2,7 +2,7 @@
 ## CARRERA DE INGENIERÍA EN TECNOLOGÍAS DE LA INFORMACIÓN
 ### COMPONENTE DE APLICACIÓN Y EXPERIMENTACIÓN — GUÍA DE PRÁCTICAS #01
 
-> Versión Markdown del informe. La versión oficial, en hoja membretada UEA y formato APA 7, es [`INFORME_AVANCE_01_UEA.pdf`](./INFORME_AVANCE_01_UEA.pdf) (editable en [`INFORME_AVANCE_01_UEA.docx`](./INFORME_AVANCE_01_UEA.docx)).
+> Versión Markdown del informe. La versión oficial, en hoja membretada UEA y formato APA 7, es [`INFORME_AVANCE_01_UEA.pdf`](./INFORME_AVANCE_01_UEA.pdf).
 
 ---
 
@@ -148,7 +148,7 @@ La Figura 1 muestra usuarios, áreas, red LAN, red inalámbrica, servidores, bas
 
 *Diagrama general del entorno tecnológico inicial de la sede Quito*
 
-![Figura 1. Diagrama general del entorno tecnológico inicial](../evidencias/diagrama_entorno_inicial_ies.png)
+![Figura 1. Diagrama general del entorno tecnológico inicial](../evidencias/diagrama_entorno_inicial_ies.drawio.png)
 
 *Nota.* Modelo académico: la configuración interna es generada y no representa la red real de la institución. Archivo editable en el Anexo 3.
 
@@ -497,7 +497,7 @@ Todos los anexos están en la carpeta *evidencias/* del repositorio de la entreg
 
 1. **Anexo 1.** 01_fuentes_primarias_web_y_rendicion_cuentas_dic2026.md: fuentes F1–F7 anonimizadas, datos públicos y contexto (1.1 y 1.2).
 2. **Anexo 2.** 02_inventario_y_clasificacion_activos_cid.md: inventario y valoración CID de 18 activos con su justificación.
-3. **Anexo 3.** 03_diagrama_general_entorno_inicial.md, diagrama_entorno_inicial_ies.png y .svg, y diagrama_entorno_inicial_ies.drawio.png (editable en draw.io).
+3. **Anexo 3.** 03_diagrama_general_entorno_inicial.md y diagrama_entorno_inicial_ies.drawio.png (imagen del diagrama, editable en draw.io).
 4. **Anexo 4.** 04_tablas_controles_y_matriz_riesgos.md: secciones 2 y 3 completas, ataques, mapa de calor, priorización y respuesta a incidentes.
 5. **Anexo 5.** 05_registro_procedencia_datos.md: datos públicos frente a generados.
 6. **Anexo 6.** inventario_y_matriz_riesgos.xlsx: inventario, matriz, tabla relacional y amenazas en hoja de cálculo con fórmulas.

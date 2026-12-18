@@ -4,11 +4,11 @@
 
 > **Modelo académico.** Los servicios marcados [P] (🟢) o [M] (🟢🟣) existen públicamente; la topología, los servidores y las debilidades marcadas como supuesto son **generados** y no representan la red real de la institución.
 
-![Diagrama del entorno inicial](./diagrama_entorno_inicial_ies.png)
+![Diagrama del entorno inicial](./diagrama_entorno_inicial_ies.drawio.png)
 
-Archivos: [`diagrama_entorno_inicial_ies.png`](./diagrama_entorno_inicial_ies.png) · [`diagrama_entorno_inicial_ies.svg`](./diagrama_entorno_inicial_ies.svg) · editable en Draw.io: [`diagrama_entorno_inicial_ies.drawio.png`](./diagrama_entorno_inicial_ies.drawio.png).
+Archivo: [`diagrama_entorno_inicial_ies.drawio.png`](./diagrama_entorno_inicial_ies.drawio.png) (imagen del diagrama, editable en draw.io).
 
-> El archivo `diagrama_entorno_inicial_ies.drawio.png` es una imagen que lleva el diagrama incrustado: GitHub lo muestra como imagen y draw.io lo abre editable (https://app.diagrams.net → *Archivo → Abrir desde → Dispositivo*). El `.svg` también se abre editable.
+> El archivo `diagrama_entorno_inicial_ies.drawio.png` es una imagen que lleva el diagrama incrustado: GitHub lo muestra como imagen y draw.io lo abre editable (https://app.diagrams.net → *Archivo → Abrir desde → Dispositivo*).
 
 ## Diagrama por capas (Mermaid)
 
