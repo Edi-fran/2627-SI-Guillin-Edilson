@@ -8,7 +8,7 @@ digraph G {
   inet [label="Internet", shape=ellipse, fillcolor="#DCE6F0"];
   usr [label="Estudiantes y docentes\n~9 300 estudiantes de grado en Quito [P]", shape=ellipse, fillcolor="#FFF7E0"];
   online [label="Modalidad en línea\n~1 900 estudiantes [P]", shape=ellipse, fillcolor="#FFF7E0"];
-  avac [label="LMS en la nube [ACT-04] [M]", fillcolor="#E8F4EA"];
+  lms [label="LMS en la nube [ACT-04] [M]", fillcolor="#E8F4EA"];
   mail [label="Correo institucional en la nube [ACT-05] [M]\nMFA no obligatorio (supuesto)", fillcolor="#FBE3E1", color="#C0392B"];
   crm [label="CRM y bolsa de empleo\n(terceros) [ACT-15] [M]"];
   matriz [label="Matriz (otra ciudad)\nsistemas centralizados (supuesto)", fillcolor="#DCE6F0"];
@@ -36,7 +36,7 @@ digraph G {
   }
 
   usr -> inet; online -> inet;
-  inet -> avac [dir=both]; inet -> mail [dir=both]; inet -> crm [dir=both];
+  inet -> lms [dir=both]; inet -> mail [dir=both]; inet -> crm [dir=both];
   inet -> isp -> fw; fw -> core;
   core -> wan -> matriz;
   core -> portal; core -> bdacad; core -> bdfin; core -> idp; core -> srv; core -> bkp; core -> ds;
