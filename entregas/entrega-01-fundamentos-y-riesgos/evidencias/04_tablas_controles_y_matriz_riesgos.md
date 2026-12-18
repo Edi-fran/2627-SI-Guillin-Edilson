@@ -146,7 +146,7 @@ Clasificadas también por su efecto en el sistema: intercepción, modificación,
 | R-06 | ACT-13 | Fuga de datos personales por un usuario interno | Exportación masiva sin registro ni alerta (supuesto) | 3 | 5 | 15 | Alto | Mitigar: Mínimo privilegio, bloquear exportaciones masivas, DLP básico en correo y acuerdos de confidencialidad. | 1–3 meses | Preventivo y de monitoreo | Generado / P e I: juicio del analista |
 | R-07 | ACT-11 | Punto de acceso falso que captura la credencial institucional | Clientes que no validan el certificado del servidor (instructivo Linux, F3) | 3 | 4 | 12 | Alto | Mitigar: Publicar el certificado de CA y exigir su validación en todos los perfiles; detección de AP no autorizados. | 1–3 meses | Preventivo y de detección | Mixto / P e I: juicio del analista |
 | R-08 | ACT-08 / ACT-10 | Movimiento lateral desde los laboratorios a la red administrativa | Segmentación insuficiente entre laboratorios y servidores (supuesto) | 3 | 4 | 12 | Alto | Mitigar: VLAN de laboratorios con reglas que solo permitan Internet y servicios docentes. | 1–3 meses | Preventivo | Generado / P e I: juicio del analista |
-| R-09 | ACT-04 | Exposición de archivos del LMS por mala configuración en la nube | Permisos del almacenamiento en la nube sin revisión periódica (supuesto) | 2 | 4 | 8 | Moderado | Mitigar: Revisión trimestral de permisos y alertas de configuración pública. | 3–6 meses | De monitoreo | Mixto / P e I: juicio del analista |
+| R-09 | ACT-04 | Exposición de archivos del LMS por mala configuración en la nube | Permisos del almacenamiento en la nube sin revisión periódica (supuesto) | 2 | 4 | 8 | Moderado | Evitar: Eliminar el acceso público o por enlace anónimo al almacenamiento del LMS: los archivos se comparten solo con usuarios autenticados; revisión trimestral de permisos. | 3–6 meses | Preventivo y de monitoreo | Mixto / P e I: juicio del analista |
 | R-10 | ACT-16 | Caída del enlace WAN hacia la matriz | Un solo enlace sin redundancia (supuesto) | 3 | 4 | 12 | Alto | Mitigar y transferir: Segundo enlace por otro proveedor y SLA con penalidad. | 1–3 meses | Preventivo | Generado / P e I: juicio del analista |
 | R-11 | ACT-06 | Ingeniería social a la mesa de ayuda para restablecer una contraseña | Verificación de identidad débil por teléfono (supuesto) | 3 | 4 | 12 | Alto | Mitigar: Protocolo de verificación (devolver la llamada, código al correo alterno) y capacitar a la mesa de ayuda. | 1–3 meses | Preventivo | Generado / P e I: juicio del analista |
 | R-12 | ACT-18 | Corte eléctrico prolongado en la sede | Autonomía de energía no probada (supuesto) | 2 | 4 | 8 | Moderado | Mitigar: Prueba mensual del generador y apagado ordenado automático. | 3–6 meses | Preventivo | Generado / P e I: juicio del analista |
@@ -202,9 +202,11 @@ Clasificadas también por su efecto en el sistema: intercepción, modificación,
 
 **Tipo de control por grupo:**
 - **Atención inmediata:** R-01, R-02, R-03, R-04.
-- **Controles preventivos programados:** R-05, R-06, R-07, R-08, R-10, R-11, R-13, R-14, R-17, R-18.
-- **Correctivos y de monitoreo:** R-09, R-12, R-15.
+- **Controles preventivos programados:** R-05, R-06, R-07, R-08, R-10, R-11, R-12, R-13, R-14, R-17, R-18.
+- **Correctivos y de monitoreo:** R-09 (además de evitarse el acceso público), R-15.
 - **Riesgo aceptado con monitoreo:** R-16.
+
+**Las cuatro estrategias de tratamiento se usan en la matriz:** *mitigar* (la mayoría), *evitar* (R-09: se elimina el acceso público al almacenamiento del LMS), *transferir* parcialmente (R-10, R-13 y R-18, mediante SLA, contratos de encargo de tratamiento o seguro) y *aceptar* con monitoreo (R-16).
 
 ## 12. Plan básico de respuesta ante incidentes (ransomware)
 
