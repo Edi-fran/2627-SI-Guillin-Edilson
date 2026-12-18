@@ -115,26 +115,26 @@ Cada activo se valoró de 1 a 3 en confidencialidad (C), integridad (I) y dispon
 
 *Inventario y clasificación CID de 18 activos*
 
-| **ID** | **Categoría**              | **Activo**                                                                                    | **C** | **I** | **D** | **Total** | **Criticidad** | **Origen**         |
-|--------|----------------------------|-----------------------------------------------------------------------------------------------|-------|-------|-------|-----------|----------------|--------------------|
-| ACT-01 | Aplicaciones web           | Portal institucional y área privada (matrícula, solicitudes, consultas)                       | 3     | 3     | 3     | 9         | Crítico        | 🟢🟣 Mixto              |
-| ACT-02 | Bases de datos             | BD de gestión académica (expedientes, calificaciones, títulos)                                | 3     | 3     | 2     | 8         | Crítico        | 🟣 Generado           |
-| ACT-03 | Bases de datos             | BD financiera (aranceles, pagos, becas y ayudas)                                              | 3     | 3     | 2     | 8         | Crítico        | 🟣 Generado           |
-| ACT-04 | Servicios en la nube       | Entorno virtual de aprendizaje (LMS) en la nube                                               | 2     | 3     | 3     | 8         | Crítico        | 🟢🟣 Mixto              |
-| ACT-05 | Servicios en la nube       | Correo institucional y suite colaborativa en la nube                                          | 3     | 2     | 2     | 7         | Alto           | 🟢🟣 Mixto              |
-| ACT-06 | Sistemas de autenticación  | Directorio de identidades: credencial única para portal, correo, plataforma académica y Wi-Fi | 3     | 3     | 3     | 9         | Crítico        | 🟢🟣 Mixto              |
-| ACT-07 | Servidores                 | Servidores virtualizados del centro de datos de la sede                                       | 2     | 3     | 3     | 8         | Crítico        | 🟣 Generado           |
-| ACT-08 | Equipos informáticos       | Laboratorios de cómputo de la sede                                                            | 1     | 2     | 2     | 5         | Medio          | 🟢🟣 Mixto              |
-| ACT-09 | Equipos informáticos       | Equipos de docentes y personal administrativo                                                 | 2     | 2     | 2     | 6         | Alto           | 🟣 Generado           |
-| ACT-10 | Redes LAN                  | Red LAN del campus (núcleo, distribución y cableado entre edificios)                          | 2     | 3     | 3     | 8         | Crítico        | 🟣 Generado           |
-| ACT-11 | Redes inalámbricas         | Red Wi-Fi de estudiantes y red de personal (802.1X)                                           | 2     | 2     | 3     | 7         | Alto           | 🟢🟣 Mixto              |
-| ACT-12 | Dispositivos móviles       | Celulares y laptops personales (BYOD) de estudiantes y docentes                               | 2     | 1     | 1     | 4         | Medio          | 🟣 Generado           |
-| ACT-13 | Información sensible       | Datos personales de estudiantes y personal (identificación, becas, bienestar)                 | 3     | 3     | 1     | 7         | Alto           | 🟣 Generado           |
-| ACT-14 | Aplicaciones web           | Repositorio institucional (tesis y publicaciones)                                             | 1     | 3     | 2     | 6         | Alto           | 🟢 Público verificado |
-| ACT-15 | Servicios en la nube       | CRM institucional y plataforma de empleabilidad de graduados                                  | 3     | 2     | 1     | 6         | Alto           | 🟢🟣 Mixto              |
-| ACT-16 | Servicios de red           | Enlaces a Internet y enlace WAN hacia la matriz                                               | 1     | 2     | 3     | 6         | Alto           | 🟣 Generado           |
-| ACT-17 | Servidores                 | Sistema de respaldos (copias locales y en la nube)                                            | 3     | 3     | 2     | 8         | Crítico        | 🟣 Generado           |
-| ACT-18 | Infraestructura de soporte | Centro de datos de la sede: energía ininterrumpida, climatización y control de acceso         | 1     | 2     | 3     | 6         | Alto           | 🟣 Generado           |
+| **ID** | **Categoría**                          | **Activo**                                                                                    | **C** | **I** | **D** | **Total** | **Criticidad** | **Origen**         |
+|--------|----------------------------------------|-----------------------------------------------------------------------------------------------|-------|-------|-------|-----------|----------------|--------------------|
+| ACT-01 | Aplicaciones web                       | Portal institucional y área privada (matrícula, solicitudes, consultas)                       | 3     | 3     | 3     | 9         | Crítico        | 🟢🟣 Mixto              |
+| ACT-02 | Bases de datos                         | BD de gestión académica (expedientes, calificaciones, títulos)                                | 3     | 3     | 2     | 8         | Crítico        | 🟣 Generado           |
+| ACT-03 | Bases de datos                         | BD financiera (aranceles, pagos, becas y ayudas)                                              | 3     | 3     | 2     | 8         | Crítico        | 🟣 Generado           |
+| ACT-04 | Servicios en la nube                   | Entorno virtual de aprendizaje (LMS) en la nube                                               | 2     | 3     | 3     | 8         | Crítico        | 🟢🟣 Mixto              |
+| ACT-05 | Servicios en la nube                   | Correo institucional y suite colaborativa en la nube                                          | 3     | 2     | 2     | 7         | Alto           | 🟢🟣 Mixto              |
+| ACT-06 | Sistemas de autenticación              | Directorio de identidades: credencial única para portal, correo, plataforma académica y Wi-Fi | 3     | 3     | 3     | 9         | Crítico        | 🟢🟣 Mixto              |
+| ACT-07 | Servidores                             | Servidores virtualizados del centro de datos de la sede                                       | 2     | 3     | 3     | 8         | Crítico        | 🟣 Generado           |
+| ACT-08 | Equipos informáticos                   | Laboratorios de cómputo de la sede                                                            | 1     | 2     | 2     | 5         | Medio          | 🟢🟣 Mixto              |
+| ACT-09 | Equipos informáticos                   | Equipos de docentes y personal administrativo                                                 | 2     | 2     | 2     | 6         | Alto           | 🟣 Generado           |
+| ACT-10 | Redes LAN e inalámbricas               | Red LAN del campus (núcleo, distribución y cableado entre edificios)                          | 2     | 3     | 3     | 8         | Crítico        | 🟣 Generado           |
+| ACT-11 | Redes LAN e inalámbricas               | Red Wi-Fi de estudiantes y red de personal (802.1X)                                           | 2     | 2     | 3     | 7         | Alto           | 🟢🟣 Mixto              |
+| ACT-12 | Dispositivos móviles                   | Celulares y laptops personales (BYOD) de estudiantes y docentes                               | 2     | 1     | 1     | 4         | Medio          | 🟣 Generado           |
+| ACT-13 | Información sensible                   | Datos personales de estudiantes y personal (identificación, becas, bienestar)                 | 3     | 3     | 1     | 7         | Alto           | 🟣 Generado           |
+| ACT-14 | Aplicaciones web                       | Repositorio institucional (tesis y publicaciones)                                             | 1     | 3     | 2     | 6         | Alto           | 🟢 Público verificado |
+| ACT-15 | Servicios en la nube                   | CRM institucional y plataforma de empleabilidad de graduados                                  | 3     | 2     | 1     | 6         | Alto           | 🟢🟣 Mixto              |
+| ACT-16 | Redes LAN e inalámbricas               | Enlaces a Internet y enlace WAN hacia la matriz                                               | 1     | 2     | 3     | 6         | Alto           | 🟣 Generado           |
+| ACT-17 | Servidores                             | Sistema de respaldos (copias locales y en la nube)                                            | 3     | 3     | 2     | 8         | Crítico        | 🟣 Generado           |
+| ACT-18 | Infraestructura de soporte (adicional) | Centro de datos de la sede: energía ininterrumpida, climatización y control de acceso         | 1     | 2     | 3     | 6         | Alto           | 🟣 Generado           |
 
 *Nota.* Valoración CID: juicio del analista. La justificación de cada valor está en el Anexo 2.
 
@@ -160,16 +160,16 @@ La Figura 1 muestra usuarios, áreas, red LAN, red inalámbrica, servidores, bas
 
 *Conceptos de seguridad aplicados al caso*
 
-| **Concepto**             | **Aplicación en la IES**                                                                                                                    | **Brecha en el modelo**                                                   |
-|--------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
-| Confidencialidad         | Solo Secretaría y el propio estudiante ven su expediente; el docente ve únicamente las notas de su curso (necesidad de conocer).            | Una credencial única robada expone portal, correo y Wi-Fi a la vez.       |
-| Integridad               | Una calificación registrada solo cambia con solicitud aprobada y queda registrada; un título no puede emitirse con notas alteradas.         | Supuesto: cuentas docentes sin MFA pueden modificar notas si son robadas. |
-| Disponibilidad           | Portal y LMS deben estar arriba en matrículas y en evaluaciones en línea (cerca de 1 900 estudiantes en línea).                             | Supuesto: un solo enlace WAN hacia la matriz y sin anti-DDoS.             |
-| Autenticación            | Algo que el usuario sabe (contraseña) más algo que tiene (app autenticadora) para portal y correo.                                          | Supuesto: MFA opcional; hoy basta la contraseña.                          |
-| Autorización             | Roles: estudiante, docente, secretaría, financiero y administrador, cada uno con mínimo privilegio.                                         | Supuesto: permisos heredados de cargos anteriores sin revisión periódica. |
-| Trazabilidad             | Debe quedar registro de quién cambió una nota, quién exportó datos y desde dónde.                                                           | Supuesto: logs dispersos por sistema, sin correlación central.            |
-| No repudio               | El docente no puede negar haber registrado una nota: firma con su cuenta nominal y hora del servidor; las actas se firman electrónicamente. | Supuesto: actas aún impresas en algunas carreras.                         |
-| Continuidad de servicios | Si cae el centro de datos de la sede, los servicios críticos deben levantarse desde la matriz o la nube (BCP y DRP).                        | Supuesto: DRP sin pruebas periódicas.                                     |
+| **Concepto**             | **Aplicación en la IES**                                                                                                                       | **Brecha en el modelo**                                                   |
+|--------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| Confidencialidad         | Solo Secretaría y el propio estudiante ven su expediente; el docente ve únicamente las notas de su curso (necesidad de conocer).               | Una credencial única robada expone portal, correo y Wi-Fi a la vez.       |
+| Integridad               | Una calificación cerrada solo cambia con una solicitud aprobada, y el cambio queda en la bitácora; ningún título se emite con notas alteradas. | Supuesto: cuentas docentes sin MFA pueden modificar notas si son robadas. |
+| Disponibilidad           | Portal y LMS deben estar disponibles en matrículas y en evaluaciones en línea (cerca de 1 900 estudiantes en línea).                           | Supuesto: un solo enlace WAN hacia la matriz y sin anti-DDoS.             |
+| Autenticación            | Algo que el usuario sabe (contraseña) más algo que tiene (app autenticadora) para portal y correo.                                             | Supuesto: MFA opcional; hoy basta la contraseña.                          |
+| Autorización             | Roles: estudiante, docente, secretaría, financiero y administrador, cada uno con mínimo privilegio.                                            | Supuesto: permisos heredados de cargos anteriores sin revisión periódica. |
+| Trazabilidad             | Debe quedar registro de quién cambió una nota, quién exportó datos y desde dónde.                                                              | Supuesto: logs dispersos por sistema, sin correlación central.            |
+| No repudio               | El docente no puede negar haber registrado una nota: firma con su cuenta nominal y hora del servidor; las actas se firman electrónicamente.    | Supuesto: actas aún impresas en algunas carreras.                         |
+| Continuidad de servicios | Si cae el centro de datos de la sede, los servicios críticos deben levantarse desde la matriz o la nube (BCP y DRP).                           | Supuesto: DRP sin pruebas periódicas.                                     |
 
 *Nota.* Elaboración propia a partir de Giménez Albacete (2023) y de las guías de estudio de las semanas 1 y 2 (UEA, 2026).
 
@@ -423,7 +423,7 @@ Se aplicaron tres criterios en orden: (a) el nivel de riesgo P × I; (b) a igual
 
 El riesgo prioritario es **R-02, ransomware (NR 20)**. Empata con R-01 en nivel, pero su impacto es 5: dejaría la sede sin portal, sin base académica y sin respaldos para recuperarse. El tratamiento es mitigar en 30 días con cuatro acciones: copia 3-2-1 con una copia inmutable en la nube, una VLAN que aísle los servidores, EDR en servidores y equipos administrativos, y una prueba de restauración trimestral que mida cuánto tarda en volver el portal. R-01 (*phishing*) va en el mismo horizonte porque su control, el MFA, es rápido y barato.
 
-R-03 es alto (NR 15), pero se adelanta a 0–30 días porque su impacto es 5 y se cubre con el mismo MFA más un cambio de procedimiento. Los demás riesgos altos y R-12 se gestionan con controles preventivos programados, y R-09 y R-15 con controles correctivos y de monitoreo. En la matriz se usan las cuatro estrategias de tratamiento: se **mitiga** la mayoría de los riesgos; se **evita** R-09 eliminando el acceso público al almacenamiento del entorno virtual; se **transfiere** parte del impacto de R-10, R-13 y R-18 mediante acuerdos de nivel de servicio, contratos de encargo de tratamiento o una póliza de seguro; y se **acepta** R-16 con monitoreo.
+R-03 es alto (NR 15), pero se adelanta a 0–30 días porque su impacto es 5 y se cubre con el mismo MFA más un cambio de procedimiento. Los demás riesgos altos y R-12 se gestionan con controles preventivos programados; R-09 se evita y queda bajo monitoreo, y R-15 se trata con controles correctivos y de monitoreo. En la matriz se usan las cuatro estrategias de tratamiento: se **mitiga** la mayoría de los riesgos; se **evita** R-09 eliminando el acceso público al almacenamiento del entorno virtual; se **transfiere** parte del impacto de R-10, R-13 y R-18 mediante acuerdos de nivel de servicio, contratos de encargo de tratamiento o una póliza de seguro; y se **acepta** R-16 con monitoreo.
 
 ### Plan básico de respuesta ante incidentes
 

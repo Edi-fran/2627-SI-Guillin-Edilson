@@ -76,7 +76,7 @@ style: |
 | :--- | :--- |
 | Confidencialidad | El docente ve solo las notas de su curso; Secretaría, el expediente. |
 | Integridad | Una nota cerrada cambia solo con aprobación y queda registrada. |
-| Disponibilidad | Portal y LMS arriba en matrículas y evaluaciones en línea. |
+| Disponibilidad | Portal y LMS disponibles en matrículas y evaluaciones en línea. |
 | Autenticación | Contraseña + app autenticadora (MFA). |
 | Autorización | Roles con mínimo privilegio: estudiante, docente, secretaría. |
 | Trazabilidad | Saber quién cambió una nota o exportó datos. |
