@@ -8,7 +8,9 @@
 
 Archivos: [`diagrama_entorno_inicial_ies.png`](./diagrama_entorno_inicial_ies.png) · [`diagrama_entorno_inicial_ies.svg`](./diagrama_entorno_inicial_ies.svg) · editable en Draw.io: [`diagrama_entorno_inicial_ies.drawio`](./diagrama_entorno_inicial_ies.drawio) (abrir en https://app.diagrams.net).
 
-## Versión Mermaid (se dibuja directamente en GitHub)
+## Diagrama por capas (Mermaid)
+
+Recorrido del tráfico: Internet → perímetro → núcleo LAN → centro de datos y campus. En rojo, los puntos débiles; en verde, los controles existentes.
 
 ```mermaid
 flowchart TB
