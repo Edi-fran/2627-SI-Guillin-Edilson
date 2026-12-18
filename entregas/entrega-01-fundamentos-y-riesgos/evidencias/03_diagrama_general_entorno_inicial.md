@@ -1,12 +1,12 @@
 # Evidencia 03 — Diagrama general del entorno tecnológico inicial (Guía, sección 1.5)
 
-> **Caso:** Institución de Educación Superior (IES) — Sede Quito y servicios institucionales compartidos (caso real anonimizado). Caso real anonimizado: se omiten el nombre de la institución, sus enlaces y los nombres de sus sistemas, y las cifras públicas se redondean. Toda la configuración interna (red, servidores, controles y vulnerabilidades) es un **modelo generado** con fines académicos: no describe la infraestructura real de la institución ni afirma que tenga esas debilidades. No se realizaron escaneos, pruebas ni accesos a sus sistemas, y no se usaron datos personales. Etiquetas: **Público verificado** (con fuente F1–F7), **Mixto** (existe públicamente; la configuración es generada), **Generado** (supuesto verosímil) y **Juicio del analista** (valoraciones CID, P e I). Ver [`05_registro_procedencia_datos.md`](./05_registro_procedencia_datos.md).
+> **Caso:** Institución de Educación Superior (IES) — Sede Quito y servicios institucionales compartidos (caso real anonimizado). Caso real anonimizado: se omiten el nombre de la institución, sus enlaces y los nombres de sus sistemas, y las cifras públicas se redondean. Toda la configuración interna (red, servidores, controles y vulnerabilidades) es un **modelo generado** con fines académicos: no describe la infraestructura real de la institución ni afirma que tenga esas debilidades. No se realizaron escaneos, pruebas ni accesos a sus sistemas, y no se usaron datos personales. Etiquetas de procedencia: 🟢 **público verificado** (fuentes F1–F7, cifras redondeadas) · 🟣 **generado** (ficticio verosímil) · 🟢🟣 **mixto** (existe públicamente; la configuración interna es generada) · ⚪ **juicio del analista** (valoraciones CID, P e I). Ver [`05_registro_procedencia_datos.md`](./05_registro_procedencia_datos.md).
 
-> **Modelo académico.** Los servicios marcados [P] o [M] existen públicamente; la topología, los servidores y las debilidades marcadas como supuesto son **generados** y no representan la red real de la institución.
+> **Modelo académico.** Los servicios marcados [P] (🟢) o [M] (🟢🟣) existen públicamente; la topología, los servidores y las debilidades marcadas como supuesto son **generados** y no representan la red real de la institución.
 
-![Diagrama del entorno inicial](./diagrama_entorno_inicial.png)
+![Diagrama del entorno inicial](./diagrama_entorno_inicial_ies.png)
 
-Archivos: [`diagrama_entorno_inicial.png`](./diagrama_entorno_inicial.png) · [`diagrama_entorno_inicial.svg`](./diagrama_entorno_inicial.svg) · editable en Draw.io: [`diagrama_entorno_inicial.drawio`](./diagrama_entorno_inicial.drawio) (abrir en https://app.diagrams.net).
+Archivos: [`diagrama_entorno_inicial_ies.png`](./diagrama_entorno_inicial_ies.png) · [`diagrama_entorno_inicial_ies.svg`](./diagrama_entorno_inicial_ies.svg) · editable en Draw.io: [`diagrama_entorno_inicial_ies.drawio`](./diagrama_entorno_inicial_ies.drawio) (abrir en https://app.diagrams.net).
 
 ## Versión Mermaid (se dibuja directamente en GitHub)
 
